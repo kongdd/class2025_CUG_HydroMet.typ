@@ -120,7 +120,7 @@ $
 == `n`段特征河长
 
 #figure(
-  image("images/河道汇流/n段特征河长.png", width: 60%),
+  image("images/n段特征河长.png", width: 60%),
   caption: [n段特征河长示意图。图件来自芮孝芳(2002,水科学进展)]
 ) <fig_>
 

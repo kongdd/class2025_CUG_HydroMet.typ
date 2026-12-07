@@ -256,25 +256,25 @@ gh auth status # 查看登录状态
 
 // #pagebreak()
 #pagebreak()
-== 1.5 实战
+// == 1.5 实战
 
-1. 将https://github.com/rpkgs/rpkg.template 克隆到本地，作为R包的模板；
+// 1. 将https://github.com/rpkgs/rpkg.template 克隆到本地，作为R包的模板；
 
-2. 添加函数，https://github.com/rpkgs/RHtests/blob/master/R/Component.R；
+// 2. 添加函数，https://github.com/rpkgs/RHtests/blob/master/R/Component.R；
 
-3. 编写文档docs、测试tests；
+// 3. 编写文档docs、测试tests；
 
-  #box-red()[
-    让AI读代码，用typst编写文档，生成测试代码，push to github。
-  ]
+//   #box-red()[
+//     让AI读代码，用typst编写文档，生成测试代码，push to github。
+//   ]
 
-4. 推到github，2-3min即可看到测试结果；
+// 4. 推到github，2-3min即可看到测试结果；
 
-== 1.6 作业
+// == 1.6 作业
 
-#box-red()[
-  总结你的操作步骤、存在的问题，采用typst编写笔记，上传到github，编译好的pdf作为作业上交。
-  *pdf命名格式：`046241_姓名.pdf`*。
+// #box-red()[
+//   总结你的操作步骤、存在的问题，采用typst编写笔记，上传到github，编译好的pdf作为作业上交。
+//   *pdf命名格式：`046241_姓名.pdf`*。
 
-  学委帮忙收齐，周六晚22点之前发给我。
-]
+//   学委帮忙收齐，周六晚22点之前发给我。
+// ]
